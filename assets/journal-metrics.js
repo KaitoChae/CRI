@@ -1,5 +1,5 @@
 window.CRI_JOURNAL_METRICS={
-  "updated_at": "2026-12-05T07:42:21.383Z",
+  "updated_at": "2026-12-05T12:40:23.228Z",
   "by_issn": {
     "13835866": {
       "impact_factor": 9.1,
@@ -626,6 +626,6 @@ window.CRI_JOURNAL_METRICS={
     "reference module in earth systems and environmental sciences": {}
   },
   "by_doi": {},
-  "sjr_last_checked_at": "2026-12-04T04:51:07.068Z",
+  "sjr_last_checked_at": "2026-12-05T12:40:23.228Z",
   "sjr_update_status": "SCImago unavailable — displaying dated, previously obtained data"
 };

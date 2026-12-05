@@ -1,5 +1,5 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-04T04:51:00.547Z",
+  "last_updated": "2026-12-05T12:40:16.661Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 22,
@@ -478,7 +478,7 @@ window.LAB_PUBLICATION_DATA={
       "title": "Immobilization Forms of Cadmium and Mercury in a Potassium-Activated Metakaolin-Based Geopolymer",
       "authors": "Pramesti Prihutami, Raudhatul Islam Chaerun, Yusuke Ohya, Tsubasa Otake, Ryosuke Kikuchi, Tsutomu Satō",
       "journal": "Minerals",
-      "details": "14(3), 311–311",
+      "details": "14(3), 311",
       "citations": 14,
       "url": "https://doi.org/10.3390/min14030311",
       "doi": "10.3390/min14030311",

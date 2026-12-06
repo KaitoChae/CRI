@@ -1,5 +1,5 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-05T12:40:16.661Z",
+  "last_updated": "2026-12-06T20:28:35.607Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 22,
@@ -375,8 +375,8 @@ window.LAB_PUBLICATION_DATA={
       "source_type": "journal",
       "book_title": "",
       "conference_proceedings": false,
-      "open_access": false,
-      "oa_url": "",
+      "open_access": true,
+      "oa_url": "https://www.dora.lib4ri.ch/psi/item/psi:67743",
       "publisher_landing_url": "https://doi.org/10.1016/j.chemosphere.2024.143871",
       "pii": "",
       "journal_url_checked_at": "2026-11-29T12:41:45.291Z"

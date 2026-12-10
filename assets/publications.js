@@ -1,9 +1,9 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-07T14:17:22.037Z",
+  "last_updated": "2026-12-10T18:58:46.239Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 22,
-    "citations": 301,
+    "citations": 304,
     "h_index": 8,
     "i10_index": 8
   },
@@ -167,7 +167,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Raudhatul Islam Chaerun, Junya Sato, Yoshihisa Hiraki, Yukihiko Yoshida, Tsutomu Satō, Takeshi Osugi",
       "journal": "Construction and Building Materials",
       "details": "500, 144270–144270",
-      "citations": 3,
+      "citations": 4,
       "url": "https://doi.org/10.1016/j.conbuildmat.2025.144270",
       "doi": "10.1016/j.conbuildmat.2025.144270",
       "type": "article",
@@ -416,7 +416,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Danni Gathot Harbowo, Aswan Aswan, Yahdi Zaim, Siti Khodijah Chaerun, Raudhatul Islam Chaerun, Widi Astuti, Tsutomu Sato",
       "journal": "Scientific Reports",
       "details": "14(1), 19101–19101",
-      "citations": 5,
+      "citations": 6,
       "url": "https://doi.org/10.1038/s41598-024-69681-0",
       "doi": "10.1038/s41598-024-69681-0",
       "type": "article",
@@ -675,7 +675,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Natatsawas Soonthornwiphat, Yutaro Kobayashi, Kanako Toda, Kazuma Kuroda, Raudhatul Islam Chaerun, Tsubasa Otake, Yogarajah Elakneswaran, John L. Provis, Tsutomu Satō",
       "journal": "Journal of Nuclear Science and Technology",
       "details": "57(10), 1181–1188",
-      "citations": 28,
+      "citations": 29,
       "url": "https://doi.org/10.1080/00223131.2020.1775717",
       "doi": "10.1080/00223131.2020.1775717",
       "type": "article",

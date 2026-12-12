@@ -1,9 +1,9 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-10T18:58:46.239Z",
+  "last_updated": "2026-12-12T09:30:53.413Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 22,
-    "citations": 304,
+    "citations": 305,
     "h_index": 8,
     "i10_index": 8
   },
@@ -167,7 +167,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Raudhatul Islam Chaerun, Junya Sato, Yoshihisa Hiraki, Yukihiko Yoshida, Tsutomu Satō, Takeshi Osugi",
       "journal": "Construction and Building Materials",
       "details": "500, 144270–144270",
-      "citations": 4,
+      "citations": 5,
       "url": "https://doi.org/10.1016/j.conbuildmat.2025.144270",
       "doi": "10.1016/j.conbuildmat.2025.144270",
       "type": "article",
@@ -512,7 +512,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Siti Khodijah Chaerun, Erian Jeremy, Raudhatul Islam Chaerun, Riri Lidya Fathira, Muhammad Iqbal Toynbee, Supandi Supandi, Tsutomu Satō",
       "journal": "International Journal of Coal Geology",
       "details": "279, 104370–104370",
-      "citations": 15,
+      "citations": 14,
       "url": "https://doi.org/10.1016/j.coal.2023.104370",
       "doi": "10.1016/j.coal.2023.104370",
       "type": "article",
@@ -642,7 +642,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Xiaobo Niu, Yogarajah Elakneswaran, Raudhatul Islam Chaerun, John L. Provis, Tsutomu Satō",
       "journal": "Journal of Hazardous Materials",
       "details": "429, 128373–128373",
-      "citations": 107,
+      "citations": 108,
       "url": "https://doi.org/10.1016/j.jhazmat.2022.128373",
       "doi": "10.1016/j.jhazmat.2022.128373",
       "type": "article",

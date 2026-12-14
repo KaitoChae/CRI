@@ -1,5 +1,5 @@
 window.CRI_JOURNAL_METRICS={
-  "updated_at": "2026-12-14T13:59:16.747Z",
+  "updated_at": "2026-12-14T20:04:37.337Z",
   "by_issn": {
     "13835866": {
       "impact_factor": 9.1,
@@ -136,7 +136,7 @@ window.CRI_JOURNAL_METRICS={
       "sjr_issn": "25726641"
     },
     "26665239": {
-      "impact_factor": 11.32,
+      "impact_factor": 11.33,
       "impact_factor_year": 2025,
       "impact_factor_source": "OpenAlex 2-year mean citedness (not Clarivate JIF)",
       "impact_factor_kind": "openalex",
@@ -415,7 +415,7 @@ window.CRI_JOURNAL_METRICS={
       "sjr_issn": "28371445"
     },
     "applied surface science advances": {
-      "impact_factor": 11.32,
+      "impact_factor": 11.33,
       "impact_factor_year": 2025,
       "impact_factor_source": "OpenAlex 2-year mean citedness (not Clarivate JIF)",
       "impact_factor_kind": "openalex",
@@ -626,6 +626,6 @@ window.CRI_JOURNAL_METRICS={
     "reference module in earth systems and environmental sciences": {}
   },
   "by_doi": {},
-  "sjr_last_checked_at": "2026-12-13T18:32:38.768Z",
+  "sjr_last_checked_at": "2026-12-14T20:04:37.337Z",
   "sjr_update_status": "SCImago unavailable — displaying dated, previously obtained data"
 };

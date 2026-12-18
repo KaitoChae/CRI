@@ -1,9 +1,9 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-12T09:30:53.413Z",
+  "last_updated": "2026-12-18T10:05:49.974Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 22,
-    "citations": 305,
+    "citations": 307,
     "h_index": 8,
     "i10_index": 8
   },
@@ -354,7 +354,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Raudhatul Islam Chaerun, Manami Ishimura, Pramesti Prihutami, Xiaobo Niu, Yusuke Ohya, Kazuma Kuroda, Kanako Toda, Ryosuke Kikuchi, Tsubasa Otake, John L. Provis, Yogarajah Elakneswaran, Tsutomu Satō",
       "journal": "Chemosphere",
       "details": "369, 143871–143871",
-      "citations": 5,
+      "citations": 6,
       "url": "https://doi.org/10.1016/j.chemosphere.2024.143871",
       "doi": "10.1016/j.chemosphere.2024.143871",
       "type": "article",
@@ -376,7 +376,7 @@ window.LAB_PUBLICATION_DATA={
       "book_title": "",
       "conference_proceedings": false,
       "open_access": true,
-      "oa_url": "https://www.dora.lib4ri.ch/psi/item/psi:67743",
+      "oa_url": "https://doi.org/10.1016/j.chemosphere.2024.143871",
       "publisher_landing_url": "https://doi.org/10.1016/j.chemosphere.2024.143871",
       "pii": "",
       "journal_url_checked_at": "2026-12-13T18:32:42.213Z"
@@ -642,7 +642,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Xiaobo Niu, Yogarajah Elakneswaran, Raudhatul Islam Chaerun, John L. Provis, Tsutomu Satō",
       "journal": "Journal of Hazardous Materials",
       "details": "429, 128373–128373",
-      "citations": 108,
+      "citations": 109,
       "url": "https://doi.org/10.1016/j.jhazmat.2022.128373",
       "doi": "10.1016/j.jhazmat.2022.128373",
       "type": "article",

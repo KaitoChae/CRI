@@ -1,9 +1,9 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-19T11:59:59.062Z",
+  "last_updated": "2026-12-21T11:14:58.169Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 22,
-    "citations": 312,
+    "citations": 315,
     "h_index": 8,
     "i10_index": 8
   },
@@ -134,7 +134,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Byoungkwan Kim, Brant Walkley, Dinu Iuga, Raudhatul Islam Chaerun, Xiaobo Niu, Wooyong Um",
       "journal": "Cement and Concrete Research",
       "details": "203, 108169–108169",
-      "citations": 0,
+      "citations": 1,
       "url": "https://doi.org/10.1016/j.cemconres.2026.108169",
       "doi": "10.1016/j.cemconres.2026.108169",
       "type": "article",
@@ -231,7 +231,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Raudhatul Islam Chaerun, Midori Sano, Yusuke Ohya, Pramesti Prihutami, Kanako Toda, Kazuma Kuroda, Ryo Nakabayashi, Isamu Kudo, Kazushige Kato, Masahiro Taniguchi, Ryosuke Kikuchi, Tsubasa Otake, Tsutomu Satō",
       "journal": "ACS Sustainable Resource Management",
       "details": "2(9), 1797–1806",
-      "citations": 5,
+      "citations": 6,
       "url": "https://doi.org/10.1021/acssusresmgt.5c00315",
       "doi": "10.1021/acssusresmgt.5c00315",
       "type": "article",
@@ -545,7 +545,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Xiaobo Niu, Yogarajah Elakneswaran, Raudhatul Islam Chaerun, Chuwei Fang, Naoki Hiroyoshi, John L. Provis, Tsutomu Satō",
       "journal": "Separation and Purification Technology",
       "details": "324, 124530–124530",
-      "citations": 29,
+      "citations": 30,
       "url": "https://doi.org/10.1016/j.seppur.2023.124530",
       "doi": "10.1016/j.seppur.2023.124530",
       "type": "article",

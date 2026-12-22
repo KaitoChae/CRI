@@ -1,9 +1,9 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-21T11:14:58.169Z",
+  "last_updated": "2026-12-22T10:51:35.300Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 22,
-    "citations": 315,
+    "citations": 317,
     "h_index": 8,
     "i10_index": 8
   },
@@ -323,7 +323,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Siti Khodijah Chaerun, Ronny Winarko, Raudhatul Islam Chaerun, Fika Rofiek Mufakhir, Sarinah Tiodora Lumbantobing, Aisyah Minzikrina Masbar Rus, Zela Tanlega Ichlas, Wahyudin Prawira Minwal, Muhammad Hafid Masruri, Imam Santoso, Widi Astuti",
       "journal": "Mineral Processing and Extractive Metallurgy Transactions of the Institutions of Mining and Metallurgy",
       "details": "134(1), 52–66",
-      "citations": 5,
+      "citations": 6,
       "url": "https://doi.org/10.1177/25726641251316396",
       "doi": "10.1177/25726641251316396",
       "type": "article",
@@ -642,7 +642,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Xiaobo Niu, Yogarajah Elakneswaran, Raudhatul Islam Chaerun, John L. Provis, Tsutomu Satō",
       "journal": "Journal of Hazardous Materials",
       "details": "429, 128373–128373",
-      "citations": 110,
+      "citations": 111,
       "url": "https://doi.org/10.1016/j.jhazmat.2022.128373",
       "doi": "10.1016/j.jhazmat.2022.128373",
       "type": "article",

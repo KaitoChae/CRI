@@ -1,9 +1,9 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-23T10:58:41.734Z",
+  "last_updated": "2026-12-24T10:57:56.128Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 23,
-    "citations": 328,
+    "citations": 329,
     "h_index": 8,
     "i10_index": 8
   },
@@ -673,7 +673,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Xiaobo Niu, Yogarajah Elakneswaran, Raudhatul Islam Chaerun, John L. Provis, Tsutomu Satō",
       "journal": "Journal of Hazardous Materials",
       "details": "429, 128373–128373",
-      "citations": 112,
+      "citations": 113,
       "url": "https://doi.org/10.1016/j.jhazmat.2022.128373",
       "doi": "10.1016/j.jhazmat.2022.128373",
       "type": "article",

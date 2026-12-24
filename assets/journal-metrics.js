@@ -1,5 +1,5 @@
 window.CRI_JOURNAL_METRICS={
-  "updated_at": "2026-12-24T10:58:01.960Z",
+  "updated_at": "2026-12-24T13:49:14.475Z",
   "by_issn": {
     "13835866": {
       "impact_factor": 9.1,

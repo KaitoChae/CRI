@@ -1,9 +1,9 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-26T10:39:26.695Z",
+  "last_updated": "2026-12-29T11:44:44.610Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 23,
-    "citations": 328,
+    "citations": 330,
     "h_index": 8,
     "i10_index": 8
   },
@@ -198,7 +198,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Raudhatul Islam Chaerun, Junya Sato, Yoshihisa Hiraki, Yukihiko Yoshida, Tsutomu Satō, Takeshi Osugi",
       "journal": "Construction and Building Materials",
       "details": "500, 144270–144270",
-      "citations": 6,
+      "citations": 8,
       "url": "https://doi.org/10.1016/j.conbuildmat.2025.144270",
       "doi": "10.1016/j.conbuildmat.2025.144270",
       "type": "article",

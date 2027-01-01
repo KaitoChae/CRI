@@ -1,9 +1,9 @@
 window.LAB_PUBLICATION_DATA={
-  "last_updated": "2026-12-29T11:44:44.610Z",
+  "last_updated": "2027-01-01T11:53:26.760Z",
   "source": "OpenAlex (ORCID) with curated corrections",
   "metrics": {
     "publications": 23,
-    "citations": 330,
+    "citations": 332,
     "h_index": 8,
     "i10_index": 8
   },
@@ -292,7 +292,7 @@ window.LAB_PUBLICATION_DATA={
       "authors": "Celca Rahmatunnisa, Raudhatul Islam Chaerun, Canggih Setya Budi, Noto Susanto Gultom",
       "journal": "Applied Surface Science Advances",
       "details": "27, 100774–100774",
-      "citations": 21,
+      "citations": 23,
       "url": "https://doi.org/10.1016/j.apsadv.2025.100774",
       "doi": "10.1016/j.apsadv.2025.100774",
       "type": "review",
